@@ -100,7 +100,7 @@ const ipGalleries = [
     "brand": "bruce",
     "title": "李小龙智能水杯礼盒",
     "kind": "产品展示",
-    "src": "assets/gallery/bruce-s3-image10.webp",
+    "src": "assets/products/cup-gift-set/cover.webp",
     "priceCny": 499,
     "priceLabel": "水杯礼盒售价",
     "detailUrl": "cup-gift-set.html"
@@ -116,11 +116,12 @@ const ipGalleries = [
   {
     "id": "bruce-s7-image27",
     "brand": "bruce",
-    "title": "BRUCE LEE-G01 · 智能眼镜",
+    "title": "李小龙 G1 智能眼镜礼盒",
     "kind": "产品展示",
-    "src": "assets/gallery/bruce-s7-image27.webp",
+    "src": "assets/products/eyewear-gift-set/cover.webp",
     "priceCny": 799,
-    "priceLabel": "眼镜礼盒售价"
+    "priceLabel": "眼镜礼盒售价",
+    "detailUrl": "eyewear-gift-set.html"
   },
   {
     "id": "bruce-s8-image32",
@@ -133,22 +134,24 @@ const ipGalleries = [
   {
     "id": "bruce-s14-image52",
     "brand": "bruce",
-    "title": "BRUCE LEE-EC1 · OWS 耳机",
+    "title": "BRUCE LEE-EC1 · C01 OWS 耳机",
     "kind": "产品展示",
-    "src": "assets/gallery/bruce-s14-image52.webp",
+    "src": "assets/products/c01-earphones/cover.webp",
     "priceCny": 899,
     "priceLabel": "内销售价",
-    "market": "domestic"
+    "market": "domestic",
+    "detailUrl": "c01-earphones.html"
   },
   {
     "id": "bruce-s17-image63",
     "brand": "bruce",
-    "title": "BRUCE LEE-EG1 · OWS 耳机",
+    "title": "BRUCE LEE-EG1 · G01 OWS 耳机",
     "kind": "产品展示",
-    "src": "assets/gallery/bruce-s17-image63.webp",
+    "src": "assets/products/g01-earphones/cover.webp",
     "priceCny": 1399,
     "priceLabel": "外销售价",
-    "market": "export"
+    "market": "export",
+    "detailUrl": "g01-earphones.html"
   },
   {
     "id": "bruce-s20-image71",

@@ -100,7 +100,7 @@ const ipGalleries = [
     "brand": "bruce",
     "title": "Bruce Lee Smart Tumbler Gift Set",
     "kind": "Product showcase",
-    "src": "../assets/gallery/bruce-s3-image10.webp",
+    "src": "../assets/products/cup-gift-set/cover.webp",
     "priceCny": 499,
     "priceLabel": "Cup gift set",
     "detailUrl": "cup-gift-set.html"
@@ -116,11 +116,12 @@ const ipGalleries = [
   {
     "id": "bruce-s7-image27",
     "brand": "bruce",
-    "title": "BRUCE LEE-G01 · Smart Glasses",
+    "title": "Bruce Lee G1 Smart Eyewear Gift Set",
     "kind": "Product showcase",
-    "src": "../assets/gallery/bruce-s7-image27.webp",
+    "src": "../assets/products/eyewear-gift-set/cover.webp",
     "priceCny": 799,
-    "priceLabel": "Eyewear gift set"
+    "priceLabel": "Eyewear gift set",
+    "detailUrl": "eyewear-gift-set.html"
   },
   {
     "id": "bruce-s8-image32",
@@ -133,22 +134,24 @@ const ipGalleries = [
   {
     "id": "bruce-s14-image52",
     "brand": "bruce",
-    "title": "BRUCE LEE-EC1 · OWS Earbuds",
+    "title": "BRUCE LEE-EC1 · C01 OWS Earphones",
     "kind": "Product showcase",
-    "src": "../assets/gallery/bruce-s14-image52.webp",
+    "src": "../assets/products/c01-earphones/cover.webp",
     "priceCny": 899,
     "priceLabel": "China market",
-    "market": "domestic"
+    "market": "domestic",
+    "detailUrl": "c01-earphones.html"
   },
   {
     "id": "bruce-s17-image63",
     "brand": "bruce",
-    "title": "BRUCE LEE-EG1 · OWS Earbuds",
+    "title": "BRUCE LEE-EG1 · G01 OWS Earphones",
     "kind": "Product showcase",
-    "src": "../assets/gallery/bruce-s17-image63.webp",
+    "src": "../assets/products/g01-earphones/cover.webp",
     "priceCny": 1399,
     "priceLabel": "Export market",
-    "market": "export"
+    "market": "export",
+    "detailUrl": "g01-earphones.html"
   },
   {
     "id": "bruce-s20-image71",
