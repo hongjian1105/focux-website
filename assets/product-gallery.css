@@ -39,7 +39,7 @@
 .product-thumbs { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 5px; margin-top: 9px; }
 .product-thumb {
   aspect-ratio: 3 / 4; border: 2px solid transparent; background-color: #eceef0;
-  background-image: var(--thumb-strip); background-size: 100% 800%;
+  background-size: 100% 800%;
   background-position: center calc(var(--thumb-index) * 100% / 7);
   background-repeat: no-repeat;
 }
