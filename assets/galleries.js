@@ -147,7 +147,7 @@ const ipGalleries = [
     "brand": "bruce",
     "title": "BRUCE LEE-EG1 · G01 OWS 耳机",
     "kind": "产品展示",
-    "src": "assets/products/g01-earphones/cover.webp",
+    "src": "assets/products/g01-earphones/cover.webp?v=20261208-g01",
     "priceCny": 1399,
     "priceLabel": "外销售价",
     "market": "export",

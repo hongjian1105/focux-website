@@ -147,7 +147,7 @@ const ipGalleries = [
     "brand": "bruce",
     "title": "BRUCE LEE-EG1 · G01 OWS Earphones",
     "kind": "Product showcase",
-    "src": "../assets/products/g01-earphones/cover.webp",
+    "src": "../assets/products/g01-earphones/cover.webp?v=20261208-g01",
     "priceCny": 1399,
     "priceLabel": "Export market",
     "market": "export",
