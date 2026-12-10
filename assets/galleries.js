@@ -118,7 +118,7 @@ const ipGalleries = [
     "brand": "bruce",
     "title": "李小龙 G1 智能眼镜礼盒",
     "kind": "产品展示",
-    "src": "assets/products/eyewear-gift-set/cover.webp",
+    "src": "assets/products/eyewear-gift-set/cover.webp?v=20261210-g1",
     "priceCny": 799,
     "priceLabel": "眼镜礼盒售价",
     "detailUrl": "eyewear-gift-set.html"

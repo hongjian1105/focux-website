@@ -118,7 +118,7 @@ const ipGalleries = [
     "brand": "bruce",
     "title": "Bruce Lee G1 Smart Eyewear Gift Set",
     "kind": "Product showcase",
-    "src": "../assets/products/eyewear-gift-set/cover.webp",
+    "src": "../assets/products/eyewear-gift-set/cover.webp?v=20261210-g1",
     "priceCny": 799,
     "priceLabel": "Eyewear gift set",
     "detailUrl": "eyewear-gift-set.html"
