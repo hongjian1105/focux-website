@@ -1,0 +1,178 @@
+.review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.review-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--line, #dce0e5);
+  border-radius: 4px;
+  color: #1b1d20;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.review-action--primary {
+  border-color: #2251f5;
+  color: #fff;
+  background: #2251f5;
+}
+
+.review-action:hover { border-color: #2251f5; }
+.review-action--primary:hover { background: #173cc5; }
+.review-action:focus-visible, .review-products a:focus-visible {
+  outline: 2px solid #2251f5;
+  outline-offset: 4px;
+}
+
+.hero-description.review-hero-description {
+  display: block;
+  max-width: min(100%, 340px);
+}
+
+.review-hero-description .review-actions { margin-top: 18px; }
+
+.review-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(24px, 5vw, 84px);
+  align-items: center;
+  margin-block: clamp(50px, 8vw, 114px);
+  padding: clamp(22px, 4vw, 60px);
+  background: #f2f3f5;
+}
+
+.review-feature h2, .review-case h2 {
+  margin: 12px 0 16px;
+  font-size: clamp(32px, 4.5vw, 64px);
+  font-weight: 760;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.review-feature p, .review-case-copy p {
+  max-width: 38em;
+  margin-bottom: 20px;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.review-feature img, .review-case-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.review-feature-media {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.review-case {
+  padding: clamp(36px, 6vw, 96px) 0;
+  color: #fff;
+  background: #171717;
+  scroll-margin-top: 84px;
+}
+
+.review-case-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(28px, 6vw, 92px);
+}
+
+.review-case .review-kicker { color: #ffdc19; }
+.review-kicker {
+  display: block;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: .08em;
+}
+
+.review-case .review-action { border-color: #ffdc19; }
+.review-case .review-action--primary { background: #ffdc19; color: #171717; }
+.review-case .review-action--primary:hover { background: #ffeb6a; }
+
+.review-case-copy dl { margin: 28px 0; }
+.review-case-copy dl div { padding: 12px 0; border-top: 1px solid #434343; }
+.review-case-copy dt { font-size: 14px; font-weight: 700; }
+.review-case-copy dd { margin: 5px 0 0; color: #d1d1d1; font-size: 14px; line-height: 1.65; }
+
+.review-case-media { margin: 0; }
+.review-case-media img {
+  width: min(100%, 415px);
+  margin: auto;
+}
+.review-case-media figcaption { margin-top: 12px; color: #d1d1d1; font-size: 12px; text-align: center; }
+
+.review-products { padding-block: clamp(40px, 7vw, 88px); }
+.review-products h3 { margin-bottom: 20px; font-size: clamp(24px, 3vw, 40px); }
+.review-products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(10px, 2vw, 26px);
+}
+
+.review-products-grid a { display: block; color: inherit; text-decoration: none; }
+.review-products-grid a:hover .review-product-title { color: #2251f5; }
+.review-products-grid img { display: block; width: 100%; height: auto; }
+.review-product-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  padding: 11px 0 7px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.review-product-price { font-size: 13px; color: #566271; }
+
+.review-product-highlight {
+  display: block;
+  margin-bottom: 6px;
+  color: #566271;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.review-product-info {
+  width: min(1100px, 90%);
+  margin-bottom: clamp(30px, 5vw, 64px);
+  padding: clamp(20px, 4vw, 40px);
+  border: 1px solid var(--line, #dce0e5);
+  background: #f6f7f9;
+  scroll-margin-top: 24px;
+}
+
+.review-product-info h2 { margin-bottom: 18px; font-size: clamp(22px, 2.5vw, 30px); }
+.review-product-info dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0;
+}
+.review-product-info dl div { padding-top: 12px; border-top: 1px solid var(--line, #dce0e5); }
+.review-product-info dt { margin-bottom: 5px; font-size: 14px; font-weight: 650; }
+.review-product-info dd { margin: 0; color: #495564; font-size: 14px; line-height: 1.65; }
+
+.review-product-actions { margin-top: 22px; }
+.review-product-actions .product-details-link { margin-top: 0; }
+#contact { scroll-margin-top: 80px; }
+
+@media (max-width: 710px) {
+  .review-case-grid, .review-feature { grid-template-columns: minmax(0, 1fr); }
+  .review-products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; }
+  .review-feature p, .review-case-copy p { font-size: 14px; }
+  .review-product-info dl { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+}
