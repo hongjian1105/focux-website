@@ -1,0 +1,272 @@
+.lg-header,
+.lg-gallery-page .product-gallery,
+.gallery-lightbox {
+  --glass-ink: #17233d;
+  --glass-blue: #2251f5;
+  --glass-edge: rgba(255, 255, 255, .9);
+  --glass-highlight: radial-gradient(ellipse at var(--light-x, 35%) var(--light-y, 12%), #fff 0%, #ffffff6b 30%, #ffffff00 70%);
+  --glass-ease: cubic-bezier(.22, .85, .34, 1.18);
+}
+
+header.lg-header {
+  position: sticky;
+  z-index: 30;
+  top: 12px;
+  width: min(1440px, calc(100% - 72px));
+  height: 76px;
+  margin: 12px auto 14px;
+  padding: 0 20px;
+  border: 1px solid #e6ecf6;
+  border-radius: 25px;
+  background: #f9fbff;
+  color: var(--glass-ink);
+  box-shadow: inset 0 1px 0 #fff, 0 5px 20px #1a3c6810;
+  transition: background-color .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+
+header.lg-header.is-scrolled {
+  border-color: #dce6f7;
+  background: #f5f8ff;
+  box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 #dbe5f5, 0 10px 36px #14284623;
+}
+
+.lg-header .identity,
+.lg-header .language-switch,
+.lg-header .contact-link { flex-shrink: 0; }
+
+header.lg-header #main-nav {
+  position: relative;
+  align-items: center;
+  gap: 1px;
+  padding: 4px;
+  border: 1px solid #d9e3f3;
+  border-radius: 100vmax;
+  background: linear-gradient(170deg, #ffffffc9, #e8f0ff8f);
+  box-shadow: inset 0 1px 3px #ffffffd9, inset 0 -1px 2px #355c9a15, 0 3px 8px #2d598214;
+  isolation: isolate;
+}
+
+header.lg-header #main-nav > a {
+  z-index: 1;
+  padding: 8px clamp(7px, .85vw, 13px);
+  border-radius: 100vmax;
+  white-space: nowrap;
+}
+
+header.lg-header #main-nav > a.current::after { display: none; }
+
+header.lg-header #main-nav > a:focus-visible,
+.lg-header .menu-toggle:focus-visible,
+.lg-gallery-page .product-gallery :is(button, .product-slides):focus-visible {
+  outline: 2px solid var(--glass-blue);
+  outline-offset: 2px;
+}
+
+.lg-nav-lens,
+.lg-thumb-lens {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--lens-width, 0px);
+  height: var(--lens-height, 0px);
+  translate: var(--lens-x, 0px) var(--lens-y, 0px);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.lg-nav-lens {
+  border: 1px solid #b8d2ff;
+  border-radius: 100vmax;
+  background: var(--glass-highlight), linear-gradient(155deg, #ecf4ff, #c2d7ffbd);
+  box-shadow: inset 0 1px 1px #fff, inset 0 -2px 4px #6594df24, 0 2px 6px #3071ff28;
+}
+
+:is(.lg-nav-lens, .lg-thumb-lens).is-positioned { opacity: 1; }
+
+:is(.lg-nav-lens, .lg-thumb-lens).is-moving {
+  transition: translate .34s var(--glass-ease), width .34s var(--glass-ease), height .34s var(--glass-ease);
+}
+
+.lg-gallery-page .product-gallery {
+  --gallery-fill: #fff9ec;
+  --gallery-accent: #e0a337;
+}
+
+.lg-gallery-page .product-gallery-stage { padding-bottom: 36px; }
+
+.lg-gallery-page .product-gallery-arrow {
+  top: calc((100% - 36px) / 2);
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--glass-edge);
+  background: var(--glass-highlight), #fff8e8;
+  color: #28220f;
+  box-shadow: inset 0 1px 1px #fff, inset 0 -2px 6px #bb8b5357, 0 5px 14px #21170538;
+  transition: scale .22s var(--glass-ease), box-shadow .22s ease, opacity .22s ease;
+}
+
+.lg-gallery-page .product-gallery-arrow:not(:disabled):hover {
+  scale: 1.09;
+  box-shadow: inset 0 1px 1px #fff, inset 0 -3px 7px #bb8b5357, 0 7px 16px #21170546;
+}
+
+.lg-gallery-page .product-gallery-arrow:not(:disabled):active { scale: .94; }
+.lg-gallery-page .product-gallery-arrow:disabled { opacity: .62; }
+
+.lg-gallery-page .product-count {
+  right: 0;
+  bottom: 1px;
+  padding: 5px 11px;
+  border: 1px solid #e4d8bd;
+  border-radius: 100vmax;
+  background: linear-gradient(160deg, #fffefa, #f8efda);
+  box-shadow: inset 0 1px 1px #fff, 0 1px 5px #21170516;
+  color: #58441f;
+  font-variant-numeric: tabular-nums;
+}
+
+.lg-gallery-page .product-thumbs {
+  position: relative;
+  margin-top: 5px;
+  padding: 4px;
+  gap: 6px;
+  border: 1px solid #eee6d7;
+  border-radius: 14px;
+  background: linear-gradient(165deg, #fffefad9, #f5f1e8c7);
+  box-shadow: inset 0 1px 2px #fff, 0 2px 6px #2420170d;
+}
+
+.lg-gallery-page .product-thumb {
+  border-width: 2px;
+  border-radius: 9px;
+  transition: opacity .18s ease;
+}
+
+.lg-gallery-page .product-thumb:hover { opacity: .82; }
+.lg-gallery-page .product-thumb[aria-current="true"] { border-color: var(--gallery-accent); }
+.lg-gallery-page .product-thumbs:has(.lg-thumb-lens.is-positioned) .product-thumb { border-color: transparent; }
+
+.lg-thumb-lens {
+  z-index: 2;
+  border: 2px solid #e0a337;
+  border-radius: 9px;
+  box-shadow: inset 0 0 0 1px #fff8eac9, inset 0 2px 8px #fffcf58f, 0 1px 5px #c2892f42;
+}
+
+.gallery-lightbox {
+  border-radius: 18px;
+  color: var(--glass-ink);
+}
+
+.gallery-lightbox .lightbox-caption { background: linear-gradient(160deg, #fff, #eff5ff); }
+
+.gallery-lightbox :is(.lightbox-close, .lightbox-controls button) {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--glass-edge);
+  border-radius: 50%;
+  color: var(--glass-ink);
+  background: var(--glass-highlight), #eef4ff;
+  box-shadow: inset 0 1px 1px #fff, inset 0 -2px 5px #6686bd30, 0 4px 12px #243b6627;
+  transition: scale .22s var(--glass-ease), box-shadow .22s ease;
+}
+
+.gallery-lightbox :is(.lightbox-close, .lightbox-controls button):hover { scale: 1.07; }
+.gallery-lightbox :is(.lightbox-close, .lightbox-controls button):active { scale: .94; }
+.gallery-lightbox :is(.lightbox-close, .lightbox-controls button):focus-visible { outline: 2px solid var(--glass-blue); }
+
+.gallery-lightbox .lightbox-controls > span {
+  padding: 5px 10px;
+  border: 1px solid #d8e4f7;
+  border-radius: 100vmax;
+  background: #f8fbff;
+  font-variant-numeric: tabular-nums;
+  animation: lg-page-count .24s ease-out;
+}
+
+@keyframes lg-page-count {
+  from { scale: .93; }
+  50% { scale: 1.07; }
+  to { scale: 1; }
+}
+
+@supports (backdrop-filter: blur(1px)) {
+  header.lg-header {
+    background: #f9fbffee;
+    backdrop-filter: blur(12px) saturate(135%);
+  }
+  header.lg-header.is-scrolled {
+    border-color: #ffffffb3;
+    background: #f5f9ff9e;
+  }
+  .lg-gallery-page .product-gallery-arrow {
+    background: var(--glass-highlight), #fff8e89e;
+    backdrop-filter: blur(9px) saturate(145%);
+  }
+  .gallery-lightbox .lightbox-close {
+    background: var(--glass-highlight), #eef4ffb8;
+    backdrop-filter: blur(9px) saturate(135%);
+  }
+}
+
+@media (max-width: 1000px) {
+  header.lg-header { width: calc(100% - 32px); height: 66px; padding: 0 15px; }
+  header.lg-header #main-nav {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    align-items: stretch;
+    padding: 7px;
+    border-radius: 19px;
+    background: #f8fbfff5;
+    box-shadow: inset 0 1px 0 #fff, 0 10px 26px #19274729;
+  }
+  header.lg-header #main-nav > a { padding: 10px 12px; }
+  header.lg-header .menu-toggle {
+    padding: 9px 10px;
+    border: 1px solid #d7e5f8;
+    border-radius: 100vmax;
+    background: linear-gradient(165deg, #fff, #ecf3ff);
+    box-shadow: inset 0 1px 0 #fff, 0 2px 6px #19374d13;
+  }
+  @supports (backdrop-filter: blur(1px)) {
+    /* The overlay sits inside the blurred header, so keep its own surface readable. */
+    header.lg-header #main-nav { background: #f7fafff5; }
+  }
+}
+
+@media (max-width: 760px) {
+  .lg-gallery-page .product-gallery-stage { padding-bottom: 56px; }
+  .lg-gallery-page .product-gallery-arrow {
+    display: grid;
+    place-items: center;
+    top: auto;
+    bottom: 5px;
+    translate: 0;
+    width: 44px;
+    height: 44px;
+  }
+  .lg-gallery-page .product-prev { left: calc(50% - 82px); }
+  .lg-gallery-page .product-next { right: calc(50% - 82px); }
+  .lg-gallery-page .product-count {
+    left: 50%;
+    right: auto;
+    bottom: 13px;
+    translate: -50% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  header.lg-header,
+  .lg-header .lg-nav-lens,
+  .lg-gallery-page :is(.product-gallery-arrow, .product-thumb, .lg-thumb-lens),
+  .gallery-lightbox :is(.lightbox-close, .lightbox-controls button) {
+    transition: none;
+  }
+  .lg-gallery-page .product-gallery-arrow:not(:disabled):is(:hover, :active) { scale: 1; }
+  .gallery-lightbox :is(.lightbox-close, .lightbox-controls button):is(:hover, :active) { scale: 1; }
+  .gallery-lightbox .lightbox-controls > span { animation: none; }
+}
